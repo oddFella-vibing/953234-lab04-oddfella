@@ -1,1 +1,2 @@
 First change for rebase test
+Second change for rebase test
